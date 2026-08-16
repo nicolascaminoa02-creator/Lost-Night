@@ -1,0 +1,6 @@
+~ start
+if Global.telePrendida == false
+	The TV is turned off
+else
+	=> END
+=> END

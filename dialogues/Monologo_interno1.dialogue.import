@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dlo6kwuga6eai"
+path="res://.godot/imported/Monologo_interno1.dialogue-4b5539787da0b37aefe4b211a9100504.tres"
+
+[deps]
+
+source_file="res://dialogues/Monologo_interno1.dialogue"
+dest_files=["res://.godot/imported/Monologo_interno1.dialogue-4b5539787da0b37aefe4b211a9100504.tres"]
+
+[params]
+
+defaults=true

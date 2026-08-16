@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cqa421mnihksp"
+path="res://.godot/imported/Tele.dialogue-a007c8e73add5f51ced1f7b720f990ec.tres"
+
+[deps]
+
+source_file="res://dialogues/Tele.dialogue"
+dest_files=["res://.godot/imported/Tele.dialogue-a007c8e73add5f51ced1f7b720f990ec.tres"]
+
+[params]
+
+defaults=true

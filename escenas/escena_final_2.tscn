@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://cj0tm4nvrv27q"]
+
+[ext_resource type="Theme" uid="uid://duf7w4clnewit" path="res://temas/boton_menuprincipal.tres" id="1_8o11k"]
+[ext_resource type="Script" uid="uid://cdcisep0jp5wu" path="res://escenas/escena_final_2.gd" id="1_dn5s7"]
+[ext_resource type="Script" uid="uid://cn3irl60ij7sl" path="res://escenas/jugar_devuelta.gd" id="2_8o11k"]
+[ext_resource type="PackedScene" uid="uid://c8p03l6kcq8p3" path="res://sonido/audio_manager.tscn" id="3_sl1vy"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dn5s7"]
+bg_color = Color(0.6745098, 0.050980393, 0.043137256, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0esuh"]
+bg_color = Color(0.5568628, 0.54901963, 0.5294118, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_meq0p"]
+bg_color = Color(0.45490196, 0.003921569, 0.003921569, 1)
+
+[node name="Escena_Final_2" type="Node2D" unique_id=513346261]
+script = ExtResource("1_dn5s7")
+
+[node name="Label" type="Label" parent="." unique_id=1323116077]
+offset_left = 19.0
+offset_top = 155.0
+offset_right = 1143.0
+offset_bottom = 356.0
+theme_override_font_sizes/font_size = 40
+text = "Too bad ! you didn't get everything, better luck next time ! "
+
+[node name="Jugar" type="Button" parent="." unique_id=1994249219]
+offset_left = 290.0
+offset_top = 409.0
+offset_right = 896.0
+offset_bottom = 570.0
+theme = ExtResource("1_8o11k")
+theme_override_colors/font_color = Color(0.5568628, 0.54901963, 0.5294118, 1)
+theme_override_colors/font_pressed_color = Color(0.6745098, 0.050980393, 0.043137256, 1)
+theme_override_colors/font_hover_color = Color(0.6313726, 0.60784316, 0.5882353, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_dn5s7")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_0esuh")
+theme_override_styles/hover = SubResource("StyleBoxFlat_meq0p")
+text = "Try Again"
+script = ExtResource("2_8o11k")
+
+[node name="AudioManager" parent="." unique_id=128975304 instance=ExtResource("3_sl1vy")]
+
+[connection signal="button_down" from="Jugar" to="Jugar" method="_play_hud_jugar"]
+[connection signal="mouse_entered" from="Jugar" to="Jugar" method="_play_hud_navegar"]

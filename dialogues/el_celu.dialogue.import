@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://cfbvfe7806ih0"
+path="res://.godot/imported/el_celu.dialogue-51bab12a319e12aa9c1eb093fa443351.tres"
+
+[deps]
+
+source_file="res://dialogues/el_celu.dialogue"
+dest_files=["res://.godot/imported/el_celu.dialogue-51bab12a319e12aa9c1eb093fa443351.tres"]
+
+[params]
+
+defaults=true

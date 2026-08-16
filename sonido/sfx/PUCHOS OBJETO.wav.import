@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://o0oc2ybu21ft"
+path="res://.godot/imported/PUCHOS OBJETO.wav-5088381b4e602e693f6498c7657a019d.sample"
+
+[deps]
+
+source_file="res://sonido/sfx/PUCHOS OBJETO.wav"
+dest_files=["res://.godot/imported/PUCHOS OBJETO.wav-5088381b4e602e693f6498c7657a019d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://csgb76vndx2oo"
+path="res://.godot/imported/TRAGO SORBO SFX.wav-e9bf747030664c70eb160df9bfb90893.sample"
+
+[deps]
+
+source_file="res://sonido/sfx/TRAGO SORBO SFX.wav"
+dest_files=["res://.godot/imported/TRAGO SORBO SFX.wav-e9bf747030664c70eb160df9bfb90893.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

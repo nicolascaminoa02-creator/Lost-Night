@@ -1,0 +1,103 @@
+[gd_scene format=3 uid="uid://ddg7d06y1dhkg"]
+
+[ext_resource type="Theme" uid="uid://duf7w4clnewit" path="res://temas/boton_menuprincipal.tres" id="1_arcut"]
+[ext_resource type="PackedScene" uid="uid://csgl18v35kyvu" path="res://escenas/controlador_partida.tscn" id="1_olkao"]
+[ext_resource type="Script" uid="uid://bjfmlfe0ttr1a" path="res://escenas/menu_principal.gd" id="1_v8ef6"]
+[ext_resource type="Script" uid="uid://6nnnjxdp8s6h" path="res://escenas/boton_jugar.gd" id="2_p8sbp"]
+[ext_resource type="Script" uid="uid://cjm8dn4k6sy3k" path="res://escenas/boton_salir.gd" id="2_qf1q6"]
+[ext_resource type="Script" uid="uid://t3bhkfmr8sye" path="res://escenas/boton_cargar.gd" id="4_bddn2"]
+[ext_resource type="Texture2D" uid="uid://bk8mn2hum8tan" path="res://imagenes/biletera.png" id="6_bddn2"]
+[ext_resource type="PackedScene" uid="uid://c8p03l6kcq8p3" path="res://sonido/audio_manager.tscn" id="7_x5yya"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x7tsv"]
+bg_color = Color(0.6745098, 0.050980393, 0.043137256, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x5yya"]
+bg_color = Color(0.5568628, 0.54901963, 0.5294118, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_31pkx"]
+bg_color = Color(0.45490196, 0.003921569, 0.003921569, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1wk1r"]
+bg_color = Color(0.09019608, 0.06666667, 0.101960786, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1vsh3"]
+bg_color = Color(0.6666667, 0.015686275, 0.003921569, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_v8ef6"]
+bg_color = Color(0.15294118, 0.11764706, 0.14509805, 1)
+
+[node name="MenuPrincipal" type="Control" unique_id=2043118944]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_v8ef6")
+
+[node name="ControladorPartida" parent="." unique_id=1632846419 instance=ExtResource("1_olkao")]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=184755574]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -20.0
+offset_top = -20.0
+offset_right = 20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="Jugar" type="Button" parent="VBoxContainer" unique_id=570974466]
+layout_mode = 2
+theme = ExtResource("1_arcut")
+theme_override_colors/font_color = Color(0.5568628, 0.54901963, 0.5294118, 1)
+theme_override_colors/font_pressed_color = Color(0.6745098, 0.050980393, 0.043137256, 1)
+theme_override_colors/font_hover_color = Color(0.6313726, 0.60784316, 0.5882353, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_x7tsv")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_x5yya")
+theme_override_styles/hover = SubResource("StyleBoxFlat_31pkx")
+text = "Play"
+script = ExtResource("2_p8sbp")
+
+[node name="Cargar" type="Button" parent="VBoxContainer" unique_id=1975524486 node_paths=PackedStringArray("controlador_partida", "boton_jugar")]
+visible = false
+layout_mode = 2
+theme = ExtResource("1_arcut")
+text = "Load
+"
+script = ExtResource("4_bddn2")
+controlador_partida = NodePath("../../ControladorPartida")
+boton_jugar = NodePath("../Jugar")
+
+[node name="Salir" type="Button" parent="VBoxContainer" unique_id=94683530]
+layout_mode = 2
+theme = ExtResource("1_arcut")
+theme_override_colors/font_color = Color(0.6666667, 0.015686275, 0.003921569, 1)
+theme_override_colors/font_pressed_color = Color(0.09019608, 0.06666667, 0.101960786, 1)
+theme_override_colors/font_hover_color = Color(0.38431373, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_1wk1r")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_1vsh3")
+theme_override_styles/hover = SubResource("StyleBoxFlat_v8ef6")
+text = "Quit
+"
+script = ExtResource("2_qf1q6")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=445489086]
+z_index = -319
+position = Vector2(439.00003, 438.99997)
+scale = Vector2(1.8794327, 1.8794326)
+texture = ExtResource("6_bddn2")
+
+[node name="AudioManager" parent="." unique_id=128975304 instance=ExtResource("7_x5yya")]
+
+[connection signal="button_down" from="VBoxContainer/Jugar" to="VBoxContainer/Jugar" method="_play_hud_jugar"]
+[connection signal="mouse_entered" from="VBoxContainer/Jugar" to="VBoxContainer/Jugar" method="_play_hud_navegar"]
+[connection signal="mouse_entered" from="VBoxContainer/Cargar" to="VBoxContainer/Cargar" method="_play_hud_navegar"]
+[connection signal="button_down" from="VBoxContainer/Salir" to="VBoxContainer/Salir" method="_play_hud_salir"]
+[connection signal="mouse_entered" from="VBoxContainer/Salir" to="VBoxContainer/Salir" method="_play_hud_navegar"]

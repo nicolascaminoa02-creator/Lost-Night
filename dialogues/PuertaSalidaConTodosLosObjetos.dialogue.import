@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://dxd6ifmx5566v"
+path="res://.godot/imported/PuertaSalidaConTodosLosObjetos.dialogue-4c013f7a46e1dd792f67e88b6581deb8.tres"
+
+[deps]
+
+source_file="res://dialogues/PuertaSalidaConTodosLosObjetos.dialogue"
+dest_files=["res://.godot/imported/PuertaSalidaConTodosLosObjetos.dialogue-4c013f7a46e1dd792f67e88b6581deb8.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bat4e26n7n7qv"]
+
+[ext_resource type="Texture2D" uid="uid://bfbp8ai040qf0" path="res://imagenes/ejemplo.png" id="1_rbgae"]
+[ext_resource type="Script" uid="uid://dfg0osjgd51wl" path="res://escenas/item_data.gd" id="1_w3u3c"]
+
+[resource]
+script = ExtResource("1_w3u3c")
+item_name = "Ejemplo"
+icon = ExtResource("1_rbgae")
+metadata/_custom_type_script = "uid://dfg0osjgd51wl"

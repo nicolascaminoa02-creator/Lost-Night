@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://8fxqvg1sck5x"
+path="res://.godot/imported/MonologoInicial.dialogue-4f048c3d8f6442a3e36747504f3be506.tres"
+
+[deps]
+
+source_file="res://dialogues/MonologoInicial.dialogue"
+dest_files=["res://.godot/imported/MonologoInicial.dialogue-4f048c3d8f6442a3e36747504f3be506.tres"]
+
+[params]
+
+defaults=true

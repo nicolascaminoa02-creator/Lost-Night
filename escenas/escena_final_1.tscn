@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://cxt4ggy63q65q"]
+
+[ext_resource type="PackedScene" uid="uid://c8p03l6kcq8p3" path="res://sonido/audio_manager.tscn" id="1_3c1u0"]
+[ext_resource type="Script" uid="uid://e7pbgset340b" path="res://escenas/escena_final_1.gd" id="1_rk47k"]
+
+[node name="Escena_Final_1" type="Node2D" unique_id=1370967140]
+script = ExtResource("1_rk47k")
+
+[node name="Label" type="Label" parent="." unique_id=120594417]
+offset_left = 231.0
+offset_top = 95.0
+offset_right = 604.0
+offset_bottom = 308.0
+text = "Good ending, go out and touch grass ! close this window "
+
+[node name="AudioManager" parent="." unique_id=128975304 instance=ExtResource("1_3c1u0")]

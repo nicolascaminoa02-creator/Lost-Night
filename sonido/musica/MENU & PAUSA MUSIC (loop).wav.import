@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://esgl5bwxs3k7"
+path="res://.godot/imported/MENU & PAUSA MUSIC (loop).wav-c6cb386f19b856f7a03f4888e576749e.sample"
+
+[deps]
+
+source_file="res://sonido/musica/MENU & PAUSA MUSIC (loop).wav"
+dest_files=["res://.godot/imported/MENU & PAUSA MUSIC (loop).wav-c6cb386f19b856f7a03f4888e576749e.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

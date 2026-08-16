@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://ckno7f2kvdxw6"]
+
+[ext_resource type="Texture2D" uid="uid://bk8mn2hum8tan" path="res://imagenes/biletera.png" id="1_x4mtx"]
+[ext_resource type="Script" uid="uid://dfg0osjgd51wl" path="res://escenas/item_data.gd" id="2_qw0wl"]
+
+[resource]
+script = ExtResource("2_qw0wl")
+item_name = "wallet"
+icon = ExtResource("1_x4mtx")
+metadata/_custom_type_script = "uid://dfg0osjgd51wl"

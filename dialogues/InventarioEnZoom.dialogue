@@ -1,0 +1,7 @@
+~ start 
+if Global.mochilaAbierta == false
+	(There's no room here for me to open my backpack,
+	I'd better step back a bit.)
+else
+	=> END
+=> END

@@ -1,0 +1,134 @@
+[gd_scene format=3 uid="uid://dguq5n5eqg603"]
+
+[ext_resource type="Script" uid="uid://brs5i5nikc1ot" path="res://escenas/comedor_1_zoom_tele.gd" id="1_7barc"]
+[ext_resource type="Texture2D" uid="uid://k0uqosaytud3" path="res://imagenes/tele mesa oscura.png" id="2_60my2"]
+[ext_resource type="Resource" uid="uid://brnkpvalkq2pp" path="res://escenas/celular.tres" id="2_vbjhh"]
+[ext_resource type="Texture2D" uid="uid://fhj2kidxk8rs" path="res://imagenes/celu.png" id="3_7n6kf"]
+[ext_resource type="Resource" uid="uid://c0o6lu4rtl86o" path="res://escenas/control_remoto.tres" id="3_k7r2b"]
+[ext_resource type="Script" uid="uid://dnaskfu1k3jwv" path="res://escenas/celu.gd" id="4_3bwiv"]
+[ext_resource type="Texture2D" uid="uid://msxo6utgh46a" path="res://imagenes/remoto.png" id="4_7n6kf"]
+[ext_resource type="Script" uid="uid://dqxocct773gv1" path="res://escenas/control_remoto.gd" id="5_3bwiv"]
+[ext_resource type="Texture2D" uid="uid://dwxhcm02texrl" path="res://imagenes/remoto pixel.png" id="9_4ei6v"]
+[ext_resource type="Script" uid="uid://b8ca41f8tu22c" path="res://escenas/color_rect1.gd" id="9_k7r2b"]
+[ext_resource type="PackedScene" uid="uid://c8p03l6kcq8p3" path="res://sonido/audio_manager.tscn" id="10_d422a"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w36ie"]
+size = Vector2(665.2601, 1571.5043)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_icoe7"]
+size = Vector2(1897.876, 92.24156)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8w0r3"]
+size = Vector2(38.994293, 54.94599)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h4t55"]
+size = Vector2(38.870293, 47.396645)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w7mgy"]
+size = Vector2(44.684387, 42.993393)
+
+[node name="comedor_1_zoom_tele" type="Node2D" unique_id=912958695]
+script = ExtResource("1_7barc")
+celu_item = ExtResource("2_vbjhh")
+control_remoto_item = ExtResource("3_k7r2b")
+
+[node name="Celu" type="Sprite2D" parent="." unique_id=537459]
+position = Vector2(552, 509)
+scale = Vector2(0.098641515, 0.09864153)
+texture = ExtResource("3_7n6kf")
+script = ExtResource("4_3bwiv")
+
+[node name="Area2D" type="Area2D" parent="Celu" unique_id=1887435665]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Celu/Area2D" unique_id=1469688163]
+position = Vector2(-2.1582031, -40.55078)
+shape = SubResource("RectangleShape2D_w36ie")
+
+[node name="ControlRemoto" type="Sprite2D" parent="." unique_id=579673813]
+position = Vector2(687.99994, 556)
+scale = Vector2(0.07027619, 0.07027619)
+texture = ExtResource("4_7n6kf")
+script = ExtResource("5_3bwiv")
+
+[node name="Area2D" type="Area2D" parent="ControlRemoto" unique_id=954678207]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ControlRemoto/Area2D" unique_id=617926551]
+position = Vector2(16.211914, -90.86719)
+scale = Vector2(0.99999976, 0.99999976)
+shape = SubResource("RectangleShape2D_w36ie")
+
+[node name="Tele" type="Sprite2D" parent="." unique_id=880106043]
+z_index = -25
+position = Vector2(592, 326)
+scale = Vector2(0.661949, 0.661949)
+texture = ExtResource("2_60my2")
+
+[node name="Area2D" type="Area2D" parent="Tele" unique_id=915398777]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Tele/Area2D" unique_id=488883292]
+position = Vector2(-51.1391, 460.04996)
+shape = SubResource("RectangleShape2D_icoe7")
+
+[node name="TeleInterior" type="Sprite2D" parent="." unique_id=660606584]
+z_index = -41
+position = Vector2(578.3981, 153.3125)
+scale = Vector2(0.6053996, 0.6053994)
+
+[node name="RemotoGrande" type="Sprite2D" parent="." unique_id=187626291]
+position = Vector2(964, 298)
+rotation = -0.34906584
+scale = Vector2(1.3934426, 1.3934426)
+texture = ExtResource("9_4ei6v")
+
+[node name="canalArriba" type="Area2D" parent="RemotoGrande" unique_id=1177190643]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RemotoGrande/canalArriba" unique_id=164187119]
+position = Vector2(26.885437, -76.75647)
+shape = SubResource("RectangleShape2D_8w0r3")
+
+[node name="canalAbajo" type="Area2D" parent="RemotoGrande" unique_id=1022358831]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RemotoGrande/canalAbajo" unique_id=1231749285]
+position = Vector2(29.307678, -21.231445)
+shape = SubResource("RectangleShape2D_h4t55")
+
+[node name="botonApagado" type="Area2D" parent="RemotoGrande" unique_id=447989448]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RemotoGrande/botonApagado" unique_id=2051950517]
+position = Vector2(-25.498352, -130.32776)
+shape = SubResource("RectangleShape2D_w7mgy")
+
+[node name="AudioManager" parent="." unique_id=128975304 instance=ExtResource("10_d422a")]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=256279434]
+z_index = 36
+offset_right = 1156.0
+offset_bottom = 649.0
+color = Color(0, 0, 0, 1)
+script = ExtResource("9_k7r2b")
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=1997466528]
+z_index = -392
+offset_right = 1156.0
+offset_bottom = 649.0
+color = Color(0, 0, 0, 1)
+script = ExtResource("9_k7r2b")
+
+[connection signal="input_event" from="Celu/Area2D" to="." method="agarrar_celular"]
+[connection signal="mouse_entered" from="Celu/Area2D" to="." method="change_cursor_hand_detalle"]
+[connection signal="mouse_exited" from="Celu/Area2D" to="." method="change_cursor_back"]
+[connection signal="input_event" from="ControlRemoto/Area2D" to="." method="agarrar_control_remoto"]
+[connection signal="mouse_entered" from="ControlRemoto/Area2D" to="." method="change_cursor_hand_detalle"]
+[connection signal="mouse_exited" from="ControlRemoto/Area2D" to="." method="change_cursor_back"]
+[connection signal="input_event" from="Tele/Area2D" to="." method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="Tele/Area2D" to="." method="change_cursor_hand_abajo"]
+[connection signal="mouse_exited" from="Tele/Area2D" to="." method="change_cursor_back"]
+[connection signal="input_event" from="RemotoGrande/canalArriba" to="." method="canal_arriba"]
+[connection signal="mouse_entered" from="RemotoGrande/canalArriba" to="." method="change_cursor_hand_detalle"]
+[connection signal="mouse_exited" from="RemotoGrande/canalArriba" to="." method="change_cursor_back"]
+[connection signal="input_event" from="RemotoGrande/canalAbajo" to="." method="canal_abajo"]
+[connection signal="mouse_entered" from="RemotoGrande/canalAbajo" to="." method="change_cursor_hand_detalle"]
+[connection signal="mouse_exited" from="RemotoGrande/canalAbajo" to="." method="change_cursor_back"]
+[connection signal="input_event" from="RemotoGrande/botonApagado" to="." method="prender_apagar"]
+[connection signal="mouse_entered" from="RemotoGrande/botonApagado" to="." method="change_cursor_hand_detalle"]
+[connection signal="mouse_exited" from="RemotoGrande/botonApagado" to="." method="change_cursor_back"]

@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://xyt4ylr6y7vh"
+path="res://.godot/imported/PuertaSalidaSinObjetos.dialogue-17f2191d06525b593799c0ef507d5e54.tres"
+
+[deps]
+
+source_file="res://dialogues/PuertaSalidaSinObjetos.dialogue"
+dest_files=["res://.godot/imported/PuertaSalidaSinObjetos.dialogue-17f2191d06525b593799c0ef507d5e54.tres"]
+
+[params]
+
+defaults=true

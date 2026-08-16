@@ -1,0 +1,253 @@
+[gd_scene format=3 uid="uid://cls0dbju7jy3o"]
+
+[ext_resource type="Script" uid="uid://bk5l3iqqjbrkb" path="res://escenas/item_slot.gd" id="1_nt5vg"]
+[ext_resource type="Script" uid="uid://cfj7dwcqema3i" path="res://escenas/inventory_panel.gd" id="1_s14ef"]
+[ext_resource type="Script" uid="uid://mpjhdi5ui5tj" path="res://escenas/inventario.gd" id="1_u55ol"]
+[ext_resource type="Script" uid="uid://cjm8dn4k6sy3k" path="res://escenas/boton_salir.gd" id="2_2qc1c"]
+[ext_resource type="Texture2D" uid="uid://d3l5d5h431yp1" path="res://icon.svg" id="2_s14ef"]
+[ext_resource type="PackedScene" uid="uid://csgl18v35kyvu" path="res://escenas/controlador_partida.tscn" id="2_tmva0"]
+[ext_resource type="Theme" uid="uid://duf7w4clnewit" path="res://temas/boton_menuprincipal.tres" id="3_lljfm"]
+[ext_resource type="Script" uid="uid://ct600h4ttyuca" path="res://escenas/boton_guardar.gd" id="3_m7b2e"]
+[ext_resource type="Script" uid="uid://t3bhkfmr8sye" path="res://escenas/boton_cargar.gd" id="3_pdmdw"]
+[ext_resource type="Script" uid="uid://6nnnjxdp8s6h" path="res://escenas/boton_jugar.gd" id="4_ijl1w"]
+[ext_resource type="Texture2D" uid="uid://fhj2kidxk8rs" path="res://imagenes/celu.png" id="8_ijl1w"]
+[ext_resource type="Texture2D" uid="uid://b04ldnvqrh331" path="res://imagenes/WhatsApp Image 2026-07-26 at 06.35.23.jpeg" id="9_78g07"]
+[ext_resource type="PackedScene" uid="uid://c8p03l6kcq8p3" path="res://sonido/audio_manager.tscn" id="13_78g07"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h5u2s"]
+size = Vector2(1007.71924, 125.07105)
+
+[node name="Inventario" type="Control" unique_id=879003886]
+z_index = -572
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_u55ol")
+
+[node name="ControladorPartida" parent="." unique_id=1632846419 instance=ExtResource("2_tmva0")]
+
+[node name="Jugar" type="Button" parent="." unique_id=1917280685]
+visible = false
+layout_mode = 0
+offset_left = 887.0
+offset_top = 56.0
+offset_right = 1095.0
+offset_bottom = 174.0
+theme = ExtResource("3_lljfm")
+text = "Play
+"
+script = ExtResource("4_ijl1w")
+
+[node name="Guardar" type="Button" parent="." unique_id=826251816 node_paths=PackedStringArray("controlador_partida", "boton_cargar")]
+visible = false
+z_index = 408
+layout_mode = 0
+offset_left = 937.4999
+offset_top = 93.26439
+offset_right = 1105.4999
+offset_bottom = 156.26439
+theme_override_font_sizes/font_size = 40
+text = "Save
+"
+script = ExtResource("3_m7b2e")
+controlador_partida = NodePath("../ControladorPartida")
+boton_cargar = NodePath("../Cargar")
+
+[node name="Cargar" type="Button" parent="." unique_id=1883922217 node_paths=PackedStringArray("controlador_partida", "boton_jugar")]
+visible = false
+z_index = 431
+layout_mode = 0
+offset_left = 953.4999
+offset_top = 182.26439
+offset_right = 1089.4999
+offset_bottom = 245.26439
+theme_override_font_sizes/font_size = 40
+text = "Load"
+script = ExtResource("3_pdmdw")
+controlador_partida = NodePath("../ControladorPartida")
+boton_jugar = NodePath("../Jugar")
+
+[node name="Salir" type="Button" parent="." unique_id=1537859398]
+visible = false
+z_index = 367
+layout_mode = 0
+offset_left = 970.4999
+offset_top = 271.2644
+offset_right = 1063.4999
+offset_bottom = 334.2644
+theme_override_font_sizes/font_size = 40
+text = "Quit"
+script = ExtResource("2_2qc1c")
+
+[node name="celu" type="Sprite2D" parent="." unique_id=1073450230]
+visible = false
+position = Vector2(1024.5, 225.26442)
+scale = Vector2(0.370317, 0.37031698)
+texture = ExtResource("8_ijl1w")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=994444724]
+z_index = -2368
+position = Vector2(575.9375, 199.41666)
+scale = Vector2(1.1998698, 1.1998698)
+texture = ExtResource("9_78g07")
+
+[node name="Area2D" type="Area2D" parent="Sprite2D" unique_id=451215936]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/Area2D" unique_id=1081469425]
+position = Vector2(5.468445, 346.51007)
+shape = SubResource("RectangleShape2D_h5u2s")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=25326005]
+
+[node name="Inventory" type="Panel" parent="CanvasLayer" unique_id=1604548910]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -445.0
+offset_right = 445.0
+offset_bottom = 469.0
+grow_horizontal = 2
+script = ExtResource("1_s14ef")
+
+[node name="MarginContainer" type="MarginContainer" parent="CanvasLayer/Inventory" unique_id=32696589]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -422.5
+offset_top = -207.5
+offset_right = 422.5
+offset_bottom = 207.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="GridContainer" type="GridContainer" parent="CanvasLayer/Inventory/MarginContainer" unique_id=205757844]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_constants/h_separation = 5
+theme_override_constants/v_separation = 5
+columns = 3
+
+[node name="ItemSlot" type="Panel" parent="CanvasLayer/Inventory/MarginContainer/GridContainer" unique_id=1414611128]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+script = ExtResource("1_nt5vg")
+
+[node name="icon" type="TextureRect" parent="CanvasLayer/Inventory/MarginContainer/GridContainer/ItemSlot" unique_id=1753302915]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.05
+anchor_top = 0.07
+anchor_right = 0.92
+anchor_bottom = 0.94
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_s14ef")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ItemSlot2" type="Panel" parent="CanvasLayer/Inventory/MarginContainer/GridContainer" unique_id=694664261]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+script = ExtResource("1_nt5vg")
+
+[node name="icon" type="TextureRect" parent="CanvasLayer/Inventory/MarginContainer/GridContainer/ItemSlot2" unique_id=378999115]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.05
+anchor_top = 0.07
+anchor_right = 0.92
+anchor_bottom = 0.94
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_s14ef")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ItemSlot3" type="Panel" parent="CanvasLayer/Inventory/MarginContainer/GridContainer" unique_id=1868541467]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+script = ExtResource("1_nt5vg")
+
+[node name="icon" type="TextureRect" parent="CanvasLayer/Inventory/MarginContainer/GridContainer/ItemSlot3" unique_id=1804354385]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.05
+anchor_top = 0.07
+anchor_right = 0.92
+anchor_bottom = 0.94
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_s14ef")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ItemSlot4" type="Panel" parent="CanvasLayer/Inventory/MarginContainer/GridContainer" unique_id=985332149]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+script = ExtResource("1_nt5vg")
+
+[node name="icon" type="TextureRect" parent="CanvasLayer/Inventory/MarginContainer/GridContainer/ItemSlot4" unique_id=726973927]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.05
+anchor_top = 0.07
+anchor_right = 0.92
+anchor_bottom = 0.94
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_s14ef")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ItemSlot5" type="Panel" parent="CanvasLayer/Inventory/MarginContainer/GridContainer" unique_id=408667939]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+script = ExtResource("1_nt5vg")
+
+[node name="icon" type="TextureRect" parent="CanvasLayer/Inventory/MarginContainer/GridContainer/ItemSlot5" unique_id=1006817185]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.05
+anchor_top = 0.07
+anchor_right = 0.92
+anchor_bottom = 0.94
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_s14ef")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="ItemSlot6" type="Panel" parent="CanvasLayer/Inventory/MarginContainer/GridContainer" unique_id=637386157]
+custom_minimum_size = Vector2(200, 200)
+layout_mode = 2
+script = ExtResource("1_nt5vg")
+
+[node name="icon" type="TextureRect" parent="CanvasLayer/Inventory/MarginContainer/GridContainer/ItemSlot6" unique_id=2112930483]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.05
+anchor_top = 0.07
+anchor_right = 0.92
+anchor_bottom = 0.94
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_s14ef")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="AudioManager" parent="." unique_id=128975304 instance=ExtResource("13_78g07")]
+
+[connection signal="input_event" from="Sprite2D/Area2D" to="." method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="Sprite2D/Area2D" to="." method="change_cursor_hand_abajo"]
+[connection signal="mouse_exited" from="Sprite2D/Area2D" to="." method="change_cursor_back"]

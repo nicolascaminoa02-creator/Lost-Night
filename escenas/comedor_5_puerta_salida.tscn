@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bsl1w4v0ovtp8"]
+
+[ext_resource type="Script" uid="uid://dhv7xjfthgo7c" path="res://escenas/comedor_5_puerta_salida.gd" id="1_dcihl"]
+[ext_resource type="Texture2D" uid="uid://c63qqxu8gi5ws" path="res://imagenes/pasillo.png" id="1_xbthi"]
+[ext_resource type="PackedScene" uid="uid://c8p03l6kcq8p3" path="res://sonido/audio_manager.tscn" id="2_rajd6"]
+
+[node name="comedor_5_puerta_salida" type="Node2D" unique_id=1357937734]
+script = ExtResource("1_dcihl")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2140882390]
+position = Vector2(577.8087, 324.5)
+scale = Vector2(1.6556123, 1.6556122)
+texture = ExtResource("1_xbthi")
+
+[node name="AudioManager" parent="." unique_id=128975304 instance=ExtResource("2_rajd6")]

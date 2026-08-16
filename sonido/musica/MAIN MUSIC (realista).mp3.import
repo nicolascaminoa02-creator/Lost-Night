@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://drh7twxd280ns"
+path="res://.godot/imported/MAIN MUSIC (realista).mp3-8dcce455598a404614bb52289dd61bde.mp3str"
+
+[deps]
+
+source_file="res://sonido/musica/MAIN MUSIC (realista).mp3"
+dest_files=["res://.godot/imported/MAIN MUSIC (realista).mp3-8dcce455598a404614bb52289dd61bde.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

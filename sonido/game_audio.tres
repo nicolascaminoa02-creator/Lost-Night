@@ -1,0 +1,145 @@
+[gd_resource type="Resource" script_class="GameAudio" format=3 uid="uid://bcg2u4qujesgn"]
+
+[ext_resource type="Script" uid="uid://wtgvgrtfpewr" path="res://sonido/game_audio.gd" id="1_ktful"]
+[ext_resource type="AudioStream" uid="uid://don2bx6fbhvvw" path="res://sonido/sfx/INVENTARIO ABRIR.wav" id="2_4o1sk"]
+[ext_resource type="Script" uid="uid://bw5tg447xa187" path="res://sonido/audio_setting.gd" id="2_bd6vx"]
+[ext_resource type="AudioStream" uid="uid://bm3gw7whqfmj4" path="res://sonido/sfx/CAMBIAR ESCENA SWOOSH.wav" id="3_t7cmp"]
+[ext_resource type="AudioStream" uid="uid://bkuvt8l4q8wt1" path="res://sonido/sfx/INVENTARIO CERRAR.wav" id="4_u6jri"]
+[ext_resource type="AudioStream" uid="uid://yrrtwhgyucn7" path="res://sonido/sfx/CLIC.wav" id="5_axhqn"]
+[ext_resource type="AudioStream" uid="uid://b3vwqvm7narss" path="res://sonido/sfx/CONVERSACION (loop).wav" id="6_3ms6x"]
+[ext_resource type="AudioStream" uid="uid://c5rrfwdxpo484" path="res://sonido/sfx/HUD ATRAS.wav" id="6_h7rrc"]
+[ext_resource type="AudioStream" uid="uid://bhn15uy86d4vq" path="res://sonido/sfx/HUD JUGAR.wav" id="7_31pkx"]
+[ext_resource type="AudioStream" uid="uid://ckv87d7kpgt3h" path="res://sonido/sfx/HUD NAVEGAR.wav" id="8_d7pwj"]
+[ext_resource type="AudioStream" uid="uid://bxudqncwpj7pq" path="res://sonido/sfx/HUD NAVEGAR INVENTARIO.wav" id="9_3ms6x"]
+[ext_resource type="AudioStream" uid="uid://dlphvsvvrjr2j" path="res://sonido/sfx/HUD OK.wav" id="10_f52wp"]
+[ext_resource type="AudioStream" uid="uid://cj3evmmppvn80" path="res://sonido/sfx/HUD OK INVENTARIO.wav" id="11_7idbm"]
+[ext_resource type="AudioStream" uid="uid://drh7twxd280ns" path="res://sonido/musica/MAIN MUSIC (realista).mp3" id="12_d7pwj"]
+[ext_resource type="AudioStream" uid="uid://esgl5bwxs3k7" path="res://sonido/musica/MENU & PAUSA MUSIC (loop).wav" id="13_3ms6x"]
+[ext_resource type="AudioStream" uid="uid://bxvk3e5et006r" path="res://sonido/musica/MAIN MUSIC (lejos).mp3" id="13_7idbm"]
+[ext_resource type="AudioStream" uid="uid://cp16twmplgnkt" path="res://sonido/sfx/PAPEL OBJETO (guardar).wav" id="13_31pkx"]
+[ext_resource type="AudioStream" uid="uid://o4b4jnw8315h" path="res://sonido/sfx/LLAVE OBJETO.wav" id="16_f52wp"]
+[ext_resource type="AudioStream" uid="uid://bttefiffg535x" path="res://sonido/sfx/SCREAMER SFX.wav" id="18_xi2sc"]
+
+[sub_resource type="Resource" id="Resource_lgbs2"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("2_4o1sk")
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_uvpe0"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("3_t7cmp")
+volume_db = 3.953000000000003
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_x0fml"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("4_u6jri")
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_f7ru4"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("5_axhqn")
+volume_db = -4.884
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_f52wp"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("6_3ms6x")
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_c4o0v"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("6_h7rrc")
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_a4t0d"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("7_31pkx")
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_qeh7u"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("8_d7pwj")
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_ddurv"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("9_3ms6x")
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_aqosj"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("10_f52wp")
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_elmug"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("11_7idbm")
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_dm0fe"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("13_7idbm")
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_utkk2"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("12_d7pwj")
+volume_db = -15.349
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_4ei6v"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("13_3ms6x")
+volume_db = -9.535
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_xi2sc"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("13_31pkx")
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_qjro3"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("13_31pkx")
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_7idbm"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("16_f52wp")
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="Resource" id="Resource_f7p3v"]
+script = ExtResource("2_bd6vx")
+source = ExtResource("18_xi2sc")
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[sub_resource type="AudioStream" id="AudioStream_tchxr"]
+
+[sub_resource type="Resource" id="Resource_jhjxh"]
+script = ExtResource("2_bd6vx")
+source = SubResource("AudioStream_tchxr")
+metadata/_custom_type_script = "uid://bw5tg447xa187"
+
+[resource]
+script = ExtResource("1_ktful")
+musicaLiving = SubResource("Resource_utkk2")
+musicaMenu = SubResource("Resource_4ei6v")
+click = SubResource("Resource_f7ru4")
+silencio = SubResource("Resource_jhjxh")
+abrirInventario = SubResource("Resource_lgbs2")
+cerrarInventario = SubResource("Resource_x0fml")
+cambiarEscena = SubResource("Resource_uvpe0")
+hudAtras = SubResource("Resource_c4o0v")
+hudJugar = SubResource("Resource_a4t0d")
+hudNavegar = SubResource("Resource_qeh7u")
+hudNavegarInventario = SubResource("Resource_ddurv")
+hudOkInventario = SubResource("Resource_elmug")
+hudOk = SubResource("Resource_aqosj")
+partidaGuardada = SubResource("Resource_qjro3")
+partidaCargada = SubResource("Resource_xi2sc")
+pistaObjeto = SubResource("Resource_7idbm")
+musicaFinal = SubResource("Resource_dm0fe")
+conversacionLoop = SubResource("Resource_f52wp")
+screamer = SubResource("Resource_f7p3v")
+metadata/_custom_type_script = "uid://wtgvgrtfpewr"

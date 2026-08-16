@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bhn15uy86d4vq"
+path="res://.godot/imported/HUD JUGAR.wav-fbb32b7ccdbc1fcae1369b33f226b937.sample"
+
+[deps]
+
+source_file="res://sonido/sfx/HUD JUGAR.wav"
+dest_files=["res://.godot/imported/HUD JUGAR.wav-fbb32b7ccdbc1fcae1369b33f226b937.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

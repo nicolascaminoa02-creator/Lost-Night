@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://bua1p2pmatqan"
+path="res://.godot/imported/InventarioEnZoom.dialogue-f279ce9d76225f966d86cce29d2f683d.tres"
+
+[deps]
+
+source_file="res://dialogues/InventarioEnZoom.dialogue"
+dest_files=["res://.godot/imported/InventarioEnZoom.dialogue-f279ce9d76225f966d86cce29d2f683d.tres"]
+
+[params]
+
+defaults=true

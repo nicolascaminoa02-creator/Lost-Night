@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://comfix51j7bwk"]
+
+[ext_resource type="Script" uid="uid://hdqtufohsrya" path="res://escenas/lampara_luz.gd" id="1_7xr6u"]
+[ext_resource type="SpriteFrames" uid="uid://d35hsgxuet0fj" path="res://escenas/spriteframes_luz.tres" id="1_h8q7o"]
+
+[node name="Lampara_Luz" type="Node2D" unique_id=1457310172 node_paths=PackedStringArray("animacion")]
+z_index = -801
+script = ExtResource("1_7xr6u")
+animacion = NodePath("AnimatedSprite2D")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=836763718]
+sprite_frames = ExtResource("1_h8q7o")
+animation = &"luzVerde"

@@ -1,0 +1,33 @@
+~ start
+[wait=1][speed=0.2]...
+???? : Yo', this party sucks !
+???? : wanna leave?
+...
+sure, let's go
+[wave](Jackpot! leaving together...)
+just hold on a bit,
+Gotta grab my bag !
+[wait=0.2]
+???? : sure
+???? : wait you outside
+[wait=0.2]
+(now, [wave]where did I leave it?)
+[wait=1]
+(There it is !)
+uh, excuse me-
+(there, my bag, huh)
+[speed=0.1](it feels lighter)
+[wait=1]
+(it's empty)
+(and I HAVE to leave)
+[wait=0.5]
+???? : YO, we leavin' or not? 
+uh, hold on, I gotta search something
+???? : ugh, always the same,
+???? : I don't have all day
+???? : don't take too long or I'll go
+no no, I'll be quick, surely, 
+[speed=0.3]I swear
+(How am I gonna lose all my stuff ugh)
+(gotta search quick, this is the one)
+=> END

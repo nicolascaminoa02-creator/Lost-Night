@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://cvkw7jn7apavy"]
+
+[ext_resource type="Script" uid="uid://cvnop0y2ql410" path="res://escenas/comedor_2_heladera.gd" id="1_pvbxi"]
+[ext_resource type="Texture2D" uid="uid://4n2wkwogtw0w" path="res://imagenes/ulises cocina.png" id="2_bc2gt"]
+[ext_resource type="Texture2D" uid="uid://c1vruro4i6my0" path="res://imagenes/cocina isla.png" id="3_2nmtv"]
+[ext_resource type="Texture2D" uid="uid://blnbflbxmg80x" path="res://imagenes/con objetos cocina.png" id="3_mc4hl"]
+[ext_resource type="Texture2D" uid="uid://bdgbw4o2sjny6" path="res://escenas/retutu peleando.png" id="4_re6s4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_de8f0"]
+size = Vector2(109.325134, 93.017006)
+
+[node name="comedor_2_heladera" type="Node2D" unique_id=2061502851]
+script = ExtResource("1_pvbxi")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1058527200]
+z_index = 80
+position = Vector2(577, 324)
+scale = Vector2(1.656, 1.656)
+texture = ExtResource("2_bc2gt")
+
+[node name="Sprite2D4" type="Sprite2D" parent="." unique_id=1037399799]
+z_index = 60
+position = Vector2(579, 323)
+scale = Vector2(1.656, 1.656)
+texture = ExtResource("3_2nmtv")
+
+[node name="Sprite2D3" type="Sprite2D" parent="." unique_id=1412641708]
+z_index = 24
+position = Vector2(572, 324)
+scale = Vector2(1.656, 1.656)
+texture = ExtResource("4_re6s4")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1808955914]
+position = Vector2(578.67096, 325.50003)
+scale = Vector2(1.6556122, 1.6556122)
+texture = ExtResource("3_mc4hl")
+
+[node name="Area2D" type="Area2D" parent="Sprite2D" unique_id=2136601049]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/Area2D" unique_id=774042755]
+position = Vector2(191.36667, -10.570099)
+scale = Vector2(0.9999993, 0.9999993)
+shape = SubResource("RectangleShape2D_de8f0")
+
+[connection signal="input_event" from="Sprite2D/Area2D" to="." method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="Sprite2D/Area2D" to="." method="change_cursor_hand_detalle"]
+[connection signal="mouse_exited" from="Sprite2D/Area2D" to="." method="change_cursor_back"]

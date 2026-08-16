@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://thoj47u585tq"
+path="res://.godot/imported/PuertaSalidaConUnParDeObjetos.dialogue-b145c753ebde96c3a6a8f6c8a0f334f2.tres"
+
+[deps]
+
+source_file="res://dialogues/PuertaSalidaConUnParDeObjetos.dialogue"
+dest_files=["res://.godot/imported/PuertaSalidaConUnParDeObjetos.dialogue-b145c753ebde96c3a6a8f6c8a0f334f2.tres"]
+
+[params]
+
+defaults=true

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://cto5suitjjd42"]
+
+[ext_resource type="Script" uid="uid://dfg0osjgd51wl" path="res://escenas/item_data.gd" id="1_3bob4"]
+[ext_resource type="Texture2D" uid="uid://cxlrvvmw3llo4" path="res://imagenes/llaves.png" id="1_gxcge"]
+
+[resource]
+script = ExtResource("1_3bob4")
+item_name = "keys"
+icon = ExtResource("1_gxcge")
+metadata/_custom_type_script = "uid://dfg0osjgd51wl"

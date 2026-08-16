@@ -1,0 +1,58 @@
+[gd_scene format=3 uid="uid://dh2kww1kngqv3"]
+
+[ext_resource type="Script" uid="uid://be22xjv7sc1kf" path="res://escenas/escena_secundaria_patio.gd" id="1_ed002"]
+[ext_resource type="PackedScene" uid="uid://rd8hbgx6607w" path="res://escenas/patio_1_ejemplo.tscn" id="2_tb68g"]
+[ext_resource type="PackedScene" uid="uid://b875qkomta0hd" path="res://escenas/patio_2_ejemplo.tscn" id="3_trs1d"]
+[ext_resource type="PackedScene" uid="uid://b7dxwpiu13vxr" path="res://escenas/patio_3_ejemplo.tscn" id="4_30as7"]
+[ext_resource type="PackedScene" uid="uid://bk0vs4ixpxwix" path="res://escenas/patio_4_ejemplo.tscn" id="5_8mys1"]
+[ext_resource type="Shader" uid="uid://dcsl2361jkn68" path="res://shaders/luz.gdshader" id="6_30as7"]
+[ext_resource type="Script" uid="uid://clf6p773uv77h" path="res://escenas/color_rect.gd" id="7_8mys1"]
+[ext_resource type="PackedScene" uid="uid://c8p03l6kcq8p3" path="res://sonido/audio_manager.tscn" id="8_8mys1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pwkgc"]
+size = Vector2(196.66675, 1130)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_og6rw"]
+shader = ExtResource("6_30as7")
+shader_parameter/active_color = 0
+
+[node name="escena_secundaria_patio" type="Node2D" unique_id=1133244181]
+script = ExtResource("1_ed002")
+niveles = Array[PackedScene]([ExtResource("2_tb68g"), ExtResource("3_trs1d"), ExtResource("4_30as7"), ExtResource("5_8mys1")])
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1551331376]
+anchor_mode = 0
+
+[node name="AreaDerecha" type="Area2D" parent="." unique_id=2139612305]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaDerecha" unique_id=2106331342]
+position = Vector2(1071, 284)
+shape = SubResource("RectangleShape2D_pwkgc")
+
+[node name="AreaIzquierda" type="Area2D" parent="." unique_id=135529629]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaIzquierda" unique_id=119558923]
+position = Vector2(62, 334)
+shape = SubResource("RectangleShape2D_pwkgc")
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1872314298]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer2" unique_id=433971240]
+material = SubResource("ShaderMaterial_og6rw")
+anchors_preset = -1
+anchor_left = -0.006076389
+anchor_right = -0.006076389
+anchor_bottom = 0.010802469
+offset_right = 1159.0
+offset_bottom = 641.0
+script = ExtResource("7_8mys1")
+metadata/_edit_use_anchors_ = true
+
+[node name="AudioManager" parent="." unique_id=128975304 instance=ExtResource("8_8mys1")]
+
+[connection signal="input_event" from="AreaDerecha" to="." method="_on_area_derecha_input_event"]
+[connection signal="mouse_entered" from="AreaDerecha" to="." method="change_cursor_hand_right"]
+[connection signal="mouse_exited" from="AreaDerecha" to="." method="change_cursor_back"]
+[connection signal="input_event" from="AreaIzquierda" to="." method="_on_area_izquierda_input_event"]
+[connection signal="mouse_entered" from="AreaIzquierda" to="." method="change_cursor_hand_left"]
+[connection signal="mouse_exited" from="AreaIzquierda" to="." method="change_cursor_back"]

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://c0o6lu4rtl86o"]
+
+[ext_resource type="Texture2D" uid="uid://msxo6utgh46a" path="res://imagenes/remoto.png" id="1_1b5lg"]
+[ext_resource type="Script" uid="uid://dfg0osjgd51wl" path="res://escenas/item_data.gd" id="1_u4ovm"]
+
+[resource]
+script = ExtResource("1_u4ovm")
+item_name = "control remoto"
+icon = ExtResource("1_1b5lg")
+metadata/_custom_type_script = "uid://dfg0osjgd51wl"

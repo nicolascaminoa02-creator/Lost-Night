@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://b7dxwpiu13vxr"]
+
+[ext_resource type="Texture2D" uid="uid://cmnon3yt2j3mg" path="res://imagenes/P9150089.JPG" id="1_r2yfh"]
+
+[node name="patio_3_ejemplo" type="Node2D" unique_id=1711650355]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=882793087]
+position = Vector2(576, 324)
+scale = Vector2(0.6, 0.6)
+texture = ExtResource("1_r2yfh")

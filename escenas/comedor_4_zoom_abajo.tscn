@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://c3f6ho7yqemva"]
+
+[ext_resource type="Texture2D" uid="uid://cyak1ja3joper" path="res://imagenes/baño mess.png" id="1_kchmc"]
+[ext_resource type="Script" uid="uid://ssmqkw5546ql" path="res://escenas/comedor_4_zoom_abajo.gd" id="1_s6ltb"]
+[ext_resource type="Resource" uid="uid://bp86kmerkfqbf" path="res://escenas/encendedor_item.tres" id="2_fbkd5"]
+[ext_resource type="Texture2D" uid="uid://8pe2apyrd50i" path="res://imagenes/fuego.png" id="3_bxapo"]
+[ext_resource type="Script" uid="uid://b63mh5abgyevk" path="res://escenas/encendedor.gd" id="4_fbkd5"]
+[ext_resource type="PackedScene" uid="uid://c8p03l6kcq8p3" path="res://sonido/audio_manager.tscn" id="6_celw7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_s6ltb"]
+size = Vector2(563.227, 60.53141)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_celw7"]
+size = Vector2(1028.5557, 900.8724)
+
+[node name="comedor_4_zoom_abajo" type="Node2D" unique_id=272057059]
+script = ExtResource("1_s6ltb")
+encendedor_item = ExtResource("2_fbkd5")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=677837515]
+position = Vector2(576, 323.99997)
+scale = Vector2(2.0897436, 2.0897439)
+texture = ExtResource("1_kchmc")
+
+[node name="Area2D" type="Area2D" parent="Sprite2D" unique_id=573341225]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Sprite2D/Area2D" unique_id=802444615]
+position = Vector2(0.71780396, 138.28502)
+scale = Vector2(1, 1.0000001)
+shape = SubResource("RectangleShape2D_s6ltb")
+
+[node name="Encendedor" type="Sprite2D" parent="." unique_id=1626313388]
+position = Vector2(850, 323)
+scale = Vector2(0.098641515, 0.09864153)
+texture = ExtResource("3_bxapo")
+script = ExtResource("4_fbkd5")
+
+[node name="Area2D" type="Area2D" parent="Encendedor" unique_id=464565]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Encendedor/Area2D" unique_id=729052720]
+position = Vector2(10.640137, 17.733887)
+shape = SubResource("RectangleShape2D_celw7")
+
+[node name="AudioManager" parent="." unique_id=128975304 instance=ExtResource("6_celw7")]
+position = Vector2(850, 323)
+scale = Vector2(0.098641515, 0.09864153)
+
+[connection signal="input_event" from="Sprite2D/Area2D" to="." method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="Sprite2D/Area2D" to="." method="change_cursor_hand_abajo"]
+[connection signal="mouse_exited" from="Sprite2D/Area2D" to="." method="change_cursor_back"]
+[connection signal="input_event" from="Encendedor/Area2D" to="." method="agarrar_encendedor"]
+[connection signal="mouse_entered" from="Encendedor/Area2D" to="." method="change_cursor_hand_detalle"]
+[connection signal="mouse_exited" from="Encendedor/Area2D" to="." method="change_cursor_back"]

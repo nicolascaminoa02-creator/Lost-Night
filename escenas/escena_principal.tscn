@@ -1,0 +1,70 @@
+[gd_scene format=3 uid="uid://dakteb71xebof"]
+
+[ext_resource type="Script" uid="uid://uc6alkkmxh0b" path="res://escenas/escena_principal.gd" id="1_3tyi2"]
+[ext_resource type="PackedScene" uid="uid://dyi73qpm20l6g" path="res://escenas/comedor_1_pared_ventana.tscn" id="2_imiid"]
+[ext_resource type="PackedScene" uid="uid://cvkw7jn7apavy" path="res://escenas/comedor_2_heladera.tscn" id="3_hxpc2"]
+[ext_resource type="PackedScene" uid="uid://lvubniqno7vx" path="res://escenas/comedor_3_fondo.tscn" id="4_arkap"]
+[ext_resource type="PackedScene" uid="uid://ckscxjr5ncey2" path="res://escenas/comedor_4_abajo.tscn" id="5_hytxr"]
+[ext_resource type="Shader" uid="uid://dcsl2361jkn68" path="res://shaders/luz.gdshader" id="6_hytxr"]
+[ext_resource type="PackedScene" uid="uid://bsl1w4v0ovtp8" path="res://escenas/comedor_5_puerta_salida.tscn" id="6_uvpe0"]
+[ext_resource type="PackedScene" uid="uid://csgl18v35kyvu" path="res://escenas/controlador_partida.tscn" id="6_x0fml"]
+[ext_resource type="Script" uid="uid://clf6p773uv77h" path="res://escenas/color_rect.gd" id="7_lgbs2"]
+[ext_resource type="PackedScene" uid="uid://c8p03l6kcq8p3" path="res://sonido/audio_manager.tscn" id="10_uvpe0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3tyi2"]
+size = Vector2(175.33337, 782.5)
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_x0fml"]
+shader = ExtResource("6_hytxr")
+shader_parameter/active_color = 0
+
+[node name="escena_principal" type="Node2D" unique_id=1875916687 node_paths=PackedStringArray("controlador_partida")]
+script = ExtResource("1_3tyi2")
+niveles = Array[PackedScene]([ExtResource("2_imiid"), ExtResource("3_hxpc2"), ExtResource("4_arkap"), ExtResource("5_hytxr"), ExtResource("6_uvpe0")])
+controlador_partida = NodePath("ControladorPartida")
+
+[node name="ControladorPartida" parent="." unique_id=1632846419 instance=ExtResource("6_x0fml")]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=987623423]
+anchor_mode = 0
+limit_enabled = false
+limit_left = 0
+limit_top = 0
+limit_right = 1152
+limit_bottom = 648
+position_smoothing_speed = 10.0
+editor_draw_limits = true
+
+[node name="AreaDerecha" type="Area2D" parent="." unique_id=588041407]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaDerecha" unique_id=1811740754]
+position = Vector2(1071, 350.25)
+shape = SubResource("RectangleShape2D_3tyi2")
+
+[node name="AreaIzquierda" type="Area2D" parent="." unique_id=152781649]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AreaIzquierda" unique_id=2130604034]
+position = Vector2(73, 369)
+shape = SubResource("RectangleShape2D_3tyi2")
+
+[node name="CanvasLayer2" type="CanvasLayer" parent="." unique_id=1973369590]
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer2" unique_id=1809535428]
+material = SubResource("ShaderMaterial_x0fml")
+anchors_preset = -1
+anchor_left = -0.006076389
+anchor_right = -0.006076389
+anchor_bottom = 0.010802469
+offset_right = 1159.0
+offset_bottom = 641.0
+script = ExtResource("7_lgbs2")
+metadata/_edit_use_anchors_ = true
+
+[node name="AudioManager" parent="." unique_id=128975304 instance=ExtResource("10_uvpe0")]
+
+[connection signal="input_event" from="AreaDerecha" to="." method="_on_area_derecha_input_event"]
+[connection signal="mouse_entered" from="AreaDerecha" to="." method="change_cursor_hand_right"]
+[connection signal="mouse_exited" from="AreaDerecha" to="." method="change_cursor_back"]
+[connection signal="input_event" from="AreaIzquierda" to="." method="_on_area_izquierda_input_event"]
+[connection signal="mouse_entered" from="AreaIzquierda" to="." method="change_cursor_hand_left"]
+[connection signal="mouse_exited" from="AreaIzquierda" to="." method="change_cursor_back"]

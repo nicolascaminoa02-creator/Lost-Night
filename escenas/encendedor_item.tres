@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://bp86kmerkfqbf"]
+
+[ext_resource type="Texture2D" uid="uid://8pe2apyrd50i" path="res://imagenes/fuego.png" id="1_8yi3v"]
+[ext_resource type="Script" uid="uid://dfg0osjgd51wl" path="res://escenas/item_data.gd" id="1_pokny"]
+
+[resource]
+script = ExtResource("1_pokny")
+item_name = "lighter"
+icon = ExtResource("1_8yi3v")
+metadata/_custom_type_script = "uid://dfg0osjgd51wl"

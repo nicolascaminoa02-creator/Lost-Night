@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dyi73qpm20l6g"]
+
+[ext_resource type="PackedScene" uid="uid://comfix51j7bwk" path="res://escenas/lampara_luz.tscn" id="1_45d1f"]
+[ext_resource type="Script" uid="uid://co6v65t6fj03o" path="res://escenas/comedor_1_pared_ventana.gd" id="1_60nme"]
+[ext_resource type="Texture2D" uid="uid://bx37eg3ef1fj7" path="res://imagenes/living con gente.png" id="2_45d1f"]
+[ext_resource type="PackedScene" uid="uid://c8p03l6kcq8p3" path="res://sonido/audio_manager.tscn" id="4_qjkb0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qjkb0"]
+size = Vector2(158.65323, 198.18658)
+
+[node name="Comedor_1_ParedVentana" type="Node2D" unique_id=1121205807]
+script = ExtResource("1_60nme")
+
+[node name="Lampara_Luz" parent="." unique_id=1457310172 instance=ExtResource("1_45d1f")]
+z_index = 75
+position = Vector2(922, 239)
+scale = Vector2(0.25, 0.25)
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=210154492]
+position = Vector2(577.00006, 323.00003)
+scale = Vector2(1.45, 1.45)
+texture = ExtResource("2_45d1f")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=695555787]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=2107612191]
+position = Vector2(745.3266, 367.90677)
+scale = Vector2(0.99999934, 0.99999934)
+shape = SubResource("RectangleShape2D_qjkb0")
+
+[node name="AudioManager" parent="." unique_id=128975304 instance=ExtResource("4_qjkb0")]
+
+[connection signal="input_event" from="Area2D" to="." method="_on_area_2d_input_event"]
+[connection signal="mouse_entered" from="Area2D" to="." method="change_cursor_hand_detalle"]
+[connection signal="mouse_exited" from="Area2D" to="." method="change_cursor_back"]

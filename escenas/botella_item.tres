@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://8ctwgucrc2ee"]
+
+[ext_resource type="Texture2D" uid="uid://d00hymh4q86yd" path="res://imagenes/wawa.png" id="1_qncj5"]
+[ext_resource type="Script" uid="uid://dfg0osjgd51wl" path="res://escenas/item_data.gd" id="1_x2l4d"]
+
+[resource]
+script = ExtResource("1_x2l4d")
+item_name = "water bottle"
+icon = ExtResource("1_qncj5")
+metadata/_custom_type_script = "uid://dfg0osjgd51wl"

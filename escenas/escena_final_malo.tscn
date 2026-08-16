@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bb6nvjy0oxkti"]
+
+[ext_resource type="Theme" uid="uid://duf7w4clnewit" path="res://temas/boton_menuprincipal.tres" id="1_b4gui"]
+[ext_resource type="Script" uid="uid://e7pbgset340b" path="res://escenas/escena_final_1.gd" id="1_c53q3"]
+[ext_resource type="Script" uid="uid://cn3irl60ij7sl" path="res://escenas/jugar_devuelta.gd" id="2_bce3f"]
+[ext_resource type="PackedScene" uid="uid://c8p03l6kcq8p3" path="res://sonido/audio_manager.tscn" id="3_bce3f"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c53q3"]
+bg_color = Color(0.6745098, 0.050980393, 0.043137256, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rn0gj"]
+bg_color = Color(0.5568628, 0.54901963, 0.5294118, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2hshh"]
+bg_color = Color(0.45490196, 0.003921569, 0.003921569, 1)
+
+[node name="Escena_FinalMalo" type="Node2D" unique_id=531740944]
+script = ExtResource("1_c53q3")
+
+[node name="Label" type="Label" parent="." unique_id=43513528]
+offset_left = 19.0
+offset_top = 155.0
+offset_right = 1143.0
+offset_bottom = 356.0
+theme_override_font_sizes/font_size = 40
+text = "Too bad ! you didn't get everything, better luck next time ! "
+metadata/_edit_use_anchors_ = true
+
+[node name="Jugar" type="Button" parent="." unique_id=1881371721]
+offset_left = 290.0
+offset_top = 409.0
+offset_right = 896.0
+offset_bottom = 570.0
+theme = ExtResource("1_b4gui")
+theme_override_colors/font_color = Color(0.5568628, 0.54901963, 0.5294118, 1)
+theme_override_colors/font_pressed_color = Color(0.6745098, 0.050980393, 0.043137256, 1)
+theme_override_colors/font_hover_color = Color(0.6313726, 0.60784316, 0.5882353, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_c53q3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rn0gj")
+theme_override_styles/hover = SubResource("StyleBoxFlat_2hshh")
+text = "Try Again"
+script = ExtResource("2_bce3f")
+metadata/_edit_use_anchors_ = true
+
+[node name="AudioManager" parent="." unique_id=128975304 instance=ExtResource("3_bce3f")]
+position = Vector2(927.0005, 115.67569)
+
+[connection signal="button_down" from="Jugar" to="Jugar" method="_play_hud_jugar"]
+[connection signal="mouse_entered" from="Jugar" to="Jugar" method="_play_hud_navegar"]

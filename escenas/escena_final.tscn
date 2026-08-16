@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://d34fcjp762hc2"]
+
+[ext_resource type="Script" uid="uid://b0y5jpgufhgx4" path="res://escenas/escena_final.gd" id="1_f2qka"]
+[ext_resource type="PackedScene" uid="uid://cxt4ggy63q65q" path="res://escenas/escena_final_1.tscn" id="2_2rs51"]
+[ext_resource type="PackedScene" uid="uid://cj0tm4nvrv27q" path="res://escenas/escena_final_2.tscn" id="3_hv1qs"]
+[ext_resource type="PackedScene" uid="uid://d4ilh8jrqoj6g" path="res://escenas/escena_final_3.tscn" id="4_v2afc"]
+[ext_resource type="PackedScene" uid="uid://cb51y1v2q0eiw" path="res://escenas/escena_final_4.tscn" id="5_q6p1j"]
+[ext_resource type="Theme" uid="uid://duf7w4clnewit" path="res://temas/boton_menuprincipal.tres" id="6_nihmx"]
+[ext_resource type="Script" uid="uid://cjm8dn4k6sy3k" path="res://escenas/boton_salir.gd" id="7_j0i8r"]
+[ext_resource type="PackedScene" uid="uid://c8p03l6kcq8p3" path="res://sonido/audio_manager.tscn" id="8_hv1qs"]
+
+[node name="Escena Final" type="Node2D" unique_id=718654854]
+script = ExtResource("1_f2qka")
+niveles = Array[PackedScene]([ExtResource("2_2rs51"), ExtResource("3_hv1qs"), ExtResource("4_v2afc"), ExtResource("5_q6p1j")])
+
+[node name="Salir" type="Button" parent="." unique_id=2017838344]
+offset_left = 462.0
+offset_top = 456.0
+offset_right = 640.0
+offset_bottom = 574.0
+theme = ExtResource("6_nihmx")
+text = "Salir
+"
+script = ExtResource("7_j0i8r")
+
+[node name="AudioManager" parent="." unique_id=128975304 instance=ExtResource("8_hv1qs")]

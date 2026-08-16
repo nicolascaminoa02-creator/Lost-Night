@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://duf7w4clnewit"]
+
+[ext_resource type="FontFile" uid="uid://dg11xjiq4ylm7" path="res://Futura Bold.otf" id="1_0uyct"]
+
+[resource]
+default_font = ExtResource("1_0uyct")
+Button/font_sizes/font_size = 120

@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ItemData" format=3 uid="uid://x60whjxe2frm"]
+
+[ext_resource type="Script" uid="uid://dfg0osjgd51wl" path="res://escenas/item_data.gd" id="1_aq3rn"]
+[ext_resource type="Texture2D" uid="uid://7fjdi7w05b0j" path="res://imagenes/malbobo.png" id="1_dc0bh"]
+
+[resource]
+script = ExtResource("1_aq3rn")
+item_name = "cigarettes"
+icon = ExtResource("1_dc0bh")
+metadata/_custom_type_script = "uid://dfg0osjgd51wl"

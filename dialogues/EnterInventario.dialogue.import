@@ -1,0 +1,16 @@
+[remap]
+
+importer="dialogue_manager"
+importer_version=15
+type="Resource"
+uid="uid://nd2v8h58g07s"
+path="res://.godot/imported/EnterInventario.dialogue-fe95721d1d750871cf99f536c2aea7f7.tres"
+
+[deps]
+
+source_file="res://dialogues/EnterInventario.dialogue"
+dest_files=["res://.godot/imported/EnterInventario.dialogue-fe95721d1d750871cf99f536c2aea7f7.tres"]
+
+[params]
+
+defaults=true

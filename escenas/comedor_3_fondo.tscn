@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://lvubniqno7vx"]
+
+[ext_resource type="Script" uid="uid://cg7dr314aqxbe" path="res://escenas/comedor_3_fondo.gd" id="1_swibl"]
+[ext_resource type="Resource" uid="uid://8ctwgucrc2ee" path="res://escenas/botella_item.tres" id="2_1wg24"]
+[ext_resource type="Texture2D" uid="uid://b0w0u3o7hafti" path="res://imagenes/patio.png" id="3_yuv4p"]
+[ext_resource type="Script" uid="uid://bxj37y2beher1" path="res://escenas/sprite_2d_2.gd" id="4_bvuo3"]
+[ext_resource type="Texture2D" uid="uid://d00hymh4q86yd" path="res://imagenes/wawa.png" id="4_yuv4p"]
+[ext_resource type="Script" uid="uid://cu2k45wtefdpg" path="res://escenas/botella.gd" id="5_48hhs"]
+[ext_resource type="PackedScene" uid="uid://c8p03l6kcq8p3" path="res://sonido/audio_manager.tscn" id="7_bvuo3"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1wg24"]
+size = Vector2(1674.0631, 1567.6606)
+
+[node name="comedor_3_fondo" type="Node2D" unique_id=1616663575]
+script = ExtResource("1_swibl")
+botella_item = ExtResource("2_1wg24")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=113582111]
+z_index = -39
+position = Vector2(582, 288)
+scale = Vector2(1.2471728, 1.2471728)
+texture = ExtResource("3_yuv4p")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=84372247]
+z_index = 508
+position = Vector2(582, 288)
+scale = Vector2(1.2471728, 1.2471728)
+texture = ExtResource("3_yuv4p")
+script = ExtResource("4_bvuo3")
+
+[node name="Botella" type="Sprite2D" parent="." unique_id=113516573]
+position = Vector2(158.00002, 503.00003)
+scale = Vector2(0.14097437, 0.14097439)
+texture = ExtResource("4_yuv4p")
+script = ExtResource("5_48hhs")
+
+[node name="Area2D" type="Area2D" parent="Botella" unique_id=1746365874]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Botella/Area2D" unique_id=2121249304]
+position = Vector2(170.24365, -31.920898)
+shape = SubResource("RectangleShape2D_1wg24")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="Botella/Area2D" unique_id=94052405]
+position = Vector2(170.24365, -31.920898)
+shape = SubResource("RectangleShape2D_1wg24")
+
+[node name="AudioManager" parent="." unique_id=128975304 instance=ExtResource("7_bvuo3")]
+
+[connection signal="input_event" from="Botella/Area2D" to="." method="agarrar_botella"]
+[connection signal="mouse_entered" from="Botella/Area2D" to="." method="change_cursor_hand_detalle"]
+[connection signal="mouse_exited" from="Botella/Area2D" to="." method="change_cursor_back"]
